@@ -2,6 +2,21 @@
   "buildCommand": "cp -r dist public",
   "outputDirectory": "public",
   "rewrites": [
-    { "source": "/sb/:path*", "destination": "https://qcqtpwncbgmauxrajvgc.supabase.co/:path*" }
+    { "source": "/sb/:path*", "destination": "https://qcqtpwncbgmauxrajvgc.supabase.co/:path*" },
+    { "source": "/hero-AXINXS6O.png", "destination": "/assets/hero-AXINXS6O.png" },
+    { "source": "/hero3-UDOANDWD.png", "destination": "/assets/hero3-UDOANDWD.png" },
+    { "source": "/m1-p1-HSHBW2XK.png", "destination": "/assets/m1-p1-HSHBW2XK.png" },
+    { "source": "/m1-p2-F5ES5EWY.png", "destination": "/assets/m1-p2-F5ES5EWY.png" },
+    { "source": "/m1-p3-SQ274XAO.png", "destination": "/assets/m1-p3-SQ274XAO.png" },
+    { "source": "/m2-p1-Y3244PB4.png", "destination": "/assets/m2-p1-Y3244PB4.png" },
+    { "source": "/m2-p2-UPJH36BA.png", "destination": "/assets/m2-p2-UPJH36BA.png" },
+    { "source": "/m2-p3-Q5TJ3DHN.png", "destination": "/assets/m2-p3-Q5TJ3DHN.png" },
+    { "source": "/poster-3XLIICDG.jpg", "destination": "/assets/poster-3XLIICDG.jpg" },
+    { "source": "/v-ai-5TTAYGPH.png", "destination": "/assets/v-ai-5TTAYGPH.png" },
+    { "source": "/v-data-WNL46R6F.png", "destination": "/assets/v-data-WNL46R6F.png" },
+    { "source": "/v-solve-DYUHNJQ3.png", "destination": "/assets/v-solve-DYUHNJQ3.png" },
+    { "source": "/v-ai-NSBBYCFV.mp4", "destination": "/assets/v-ai-NSBBYCFV.mp4" },
+    { "source": "/v-data-3QVTIK3J.mp4", "destination": "/assets/v-data-3QVTIK3J.mp4" },
+    { "source": "/v-solve-6MAXHB2V.mp4", "destination": "/assets/v-solve-6MAXHB2V.mp4" }
   ]
 }
