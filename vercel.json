@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cp -r dist public",
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/sb/:path*", "destination": "https://qcqtpwncbgmauxrajvgc.supabase.co/:path*" }
+  ]
+}
