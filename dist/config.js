@@ -4,5 +4,5 @@ window.__SUPABASE_KEY__ = "sb_publishable_erlp9KVRwCvfMvXWitCzGQ_9yNCCs13";
 // إيميل حساب المعلم (اختياري: لو فاضي هيطلبه في شاشة الدخول).
 window.__SUPABASE_TEACHER_EMAIL__ = "";
 // true = كل النداءات على /sb/* (نفس أصل الموقع). false = اتصال مباشر بمشروع Supabase.
-window.__SB_PROXY__ = true;
+window.__SB_PROXY__ = false;
 window.MT_API_BASE = "";
