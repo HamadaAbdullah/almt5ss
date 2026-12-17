@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="منصة المتخصص">
+  <title>منصة المتخصص</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7A2231"/>
+      <stop offset="0.55" stop-color="#6E1D2A"/>
+      <stop offset="1" stop-color="#4E1420"/>
+    </linearGradient>
+    <linearGradient id="gd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8E4B4"/>
+      <stop offset="1" stop-color="#D9B564"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="13" fill="url(#bg)"/>
+  <path d="M63 -383Q59 -347 55.0 -305.5Q51 -264 47.5 -224.0Q44 -184 42.0 -150.0Q40 -116 40 -94Q40 -27 58.5 34.5Q77 96 113.0 144.5Q149 193 201.0 221.0Q253 249 320 249Q339 249 373.0 241.0Q407 233 455.0 217.5Q503 202 562.5 180.5Q622 159 691 131L649 -37Q599 -26 547.5 -15.0Q496 -4 450.0 5.0Q404 14 370.0 19.0Q336 24 320 24Q299 24 279.0 13.5Q259 3 246.0 -23.0Q233 -49 233 -94Q233 -113 235.5 -146.0Q238 -179 242.0 -220.0Q246 -261 250.5 -303.0Q255 -345 258 -383ZM649 -37 457 34Q486 77 501.0 126.5Q516 176 516 226Q516 284 498.0 311.0Q480 338 450 338Q430 338 406.0 326.0Q382 314 356.5 291.5Q331 269 304 237L132 351Q159 386 190.5 422.5Q222 459 260.0 490.0Q298 521 344.5 540.0Q391 559 447 559Q508 559 556.5 535.0Q605 511 639.0 467.5Q673 424 691.0 364.0Q709 304 709 231Q709 160 692.5 90.0Q676 20 649 -37Z" fill="url(#gd)" stroke="url(#gd)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"
+        transform="translate(8.592 37.500) scale(0.06251 -0.06251)"/>
+</svg>
