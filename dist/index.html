@@ -10,16 +10,44 @@
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180.png" />
-<meta name="theme-color" content="#6E1D2A" />
+<link rel="manifest" href="manifest.webmanifest" />
+<meta name="theme-color" content="#6E1D2A" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#171717" media="(prefers-color-scheme: dark)" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="المتخصص" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <script>/* الوضع الليلي بيتحدد قبل أول رسم — عشان مفيش وميض بلون غلط */
 (function(){try{var m=localStorage.getItem('mt-theme');if(m==='dark'||m==='light')document.documentElement.setAttribute('data-theme',m);}catch(e){}})();
 </script>
 <style>:root[data-theme="dark"] body{background:#171717}</style>
-<link rel="stylesheet" href="app-HURL4T74.css" />
+<link rel="stylesheet" href="app-VZASJECU.css" />
 <script src="config.js"></script>
 </head>
 <body>
 <div id="root"></div>
-<script type="module" src="app-ZUCXC3AX.js"></script>
+<script type="module" src="app-CQEYFS7R.js"></script>
+<script>/* تسجيل عامل الخدمة (PWA): الكاش مربوط ببصمة الحزمة، ونسخة جديدة بتاخد مكانها فورًا */
+(function(){
+  if(!('serviceWorker' in navigator)) return;
+  window.addEventListener('load', function(){
+    navigator.serviceWorker.register('sw.js', { scope: './', updateViaCache: 'none' }).then(function(reg){
+      reg.update().catch(function(){});
+      reg.addEventListener('updatefound', function(){
+        var nw = reg.installing;
+        if(!nw) return;
+        nw.addEventListener('statechange', function(){
+          if(nw.state === 'installed' && navigator.serviceWorker.controller) window.dispatchEvent(new Event('mt-sw-updated'));
+        });
+      });
+    }).catch(function(){});
+    var reloaded = false;
+    navigator.serviceWorker.addEventListener('controllerchange', function(){
+      if(reloaded) return; reloaded = true;
+      if(!sessionStorage.getItem('mt-sw-reloaded')){ sessionStorage.setItem('mt-sw-reloaded','1'); location.reload(); }
+    });
+  });
+})();
+</script>
 </body>
 </html>
