@@ -1,6 +1,6 @@
-/* عامل خدمة منصة المتخصص — الكاش مربوط ببصمة الحزمة app-QQCMSV5B__app-HC2UKTOM */
-const V = 'app-QQCMSV5B__app-HC2UKTOM';
-const SHELL = ["./","index.html","offline.html","app-HC2UKTOM.css","app-QQCMSV5B.js","config.js","favicon.svg","icon-192.png","icon-512.png","alex-ar-63GOMACS.woff2","alex-la-DBZCQOYS.woff2","baloo-ar-U2PWYYYN.woff2","baloo-la-VLXV3OXE.woff2","cairo-700-ar-AUPFHDUF.woff2","cairo-900-ar-DDL4BPYV.woff2","lalezar-ar-WI6OGJLX.woff2","marhey-ar-VZUGIKRH.woff2","marhey-la-TNBJKHVL.woff2","plex-400-ar-HDFIX7LY.woff2","plex-400-la-W2AG3YJR.woff2","plex-500-ar-AAIACC75.woff2","plex-500-la-5LQDONK7.woff2","plex-600-ar-LS4CIPTS.woff2","plex-700-ar-HXTRD7MG.woff2","plex-700-la-PNVBXMWU.woff2","reemkufi-ar-CX3V3WGF.woff2"];
+/* عامل خدمة منصة المتخصص — الكاش مربوط ببصمة الحزمة app-R6Y3BR6Y__app-ULHCDIVY */
+const V = 'app-R6Y3BR6Y__app-ULHCDIVY';
+const SHELL = ["./","index.html","offline.html","app-ULHCDIVY.css","app-R6Y3BR6Y.js","config.js","favicon.svg","icon-192.png","icon-512.png","alex-ar-63GOMACS.woff2","alex-la-DBZCQOYS.woff2","baloo-ar-U2PWYYYN.woff2","baloo-la-VLXV3OXE.woff2","cairo-700-ar-AUPFHDUF.woff2","cairo-900-ar-DDL4BPYV.woff2","lalezar-ar-WI6OGJLX.woff2","marhey-ar-VZUGIKRH.woff2","marhey-la-TNBJKHVL.woff2","plex-400-ar-HDFIX7LY.woff2","plex-400-la-W2AG3YJR.woff2","plex-500-ar-AAIACC75.woff2","plex-500-la-5LQDONK7.woff2","plex-600-ar-LS4CIPTS.woff2","plex-700-ar-HXTRD7MG.woff2","plex-700-la-PNVBXMWU.woff2","reemkufi-ar-CX3V3WGF.woff2"];
 const MAX_BYTES = 3 * 1024 * 1024;
 
 self.addEventListener('install', (e) => {
