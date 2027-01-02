@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /#/teacher
+Disallow: /#/me
+Disallow: /#/parent
+Disallow: /#/student
+Disallow: /#/codes
+Sitemap: https://almt5ss.com/sitemap.xml
